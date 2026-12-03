@@ -1,74 +1,74 @@
 {
-  "updated_at": "2026-12-02 01:26 UTC",
+  "updated_at": "2026-12-03 06:26 UTC",
   "top10_daily": [
     {
       "rank": 1,
       "name": "Samsung Galaxy S27 Ultra",
       "url": "https://www.gsmarena.com/samsung_galaxy_s27_ultra-15075.php",
-      "value": "17,600",
+      "value": "18,672",
       "label": "Daily Hits"
     },
     {
       "rank": 2,
       "name": "Xiaomi 18 Pro Max",
       "url": "https://www.gsmarena.com/xiaomi_18_pro_max-14958.php",
-      "value": "14,258",
+      "value": "14,348",
       "label": "Daily Hits"
     },
     {
       "rank": 3,
       "name": "Samsung Galaxy S26 Ultra",
       "url": "https://www.gsmarena.com/samsung_galaxy_s26_ultra-14320.php",
-      "value": "13,440",
+      "value": "13,511",
       "label": "Daily Hits"
     },
     {
       "rank": 4,
       "name": "Samsung Galaxy A57",
       "url": "https://www.gsmarena.com/samsung_galaxy_a57-14379.php",
-      "value": "13,287",
+      "value": "13,372",
       "label": "Daily Hits"
     },
     {
       "rank": 5,
       "name": "Apple iPhone 18 Pro Max",
       "url": "https://www.gsmarena.com/apple_iphone_18_pro_max-14716.php",
-      "value": "13,116",
+      "value": "13,339",
       "label": "Daily Hits"
     },
     {
       "rank": 6,
       "name": "Samsung Galaxy A17",
       "url": "https://www.gsmarena.com/samsung_galaxy_a17-14041.php",
-      "value": "10,379",
+      "value": "10,463",
       "label": "Daily Hits"
     },
     {
       "rank": 7,
       "name": "Motorola Signature 27",
       "url": "https://www.gsmarena.com/motorola_signature_27-14955.php",
-      "value": "10,152",
+      "value": "10,199",
       "label": "Daily Hits"
     },
     {
       "rank": 8,
       "name": "Xiaomi Redmi Note 17",
       "url": "https://www.gsmarena.com/xiaomi_redmi_note_17-14846.php",
-      "value": "8,384",
+      "value": "8,589",
       "label": "Daily Hits"
     },
     {
       "rank": 9,
-      "name": "Honor Magic9 Pro Max",
-      "url": "https://www.gsmarena.com/honor_magic9_pro_max-14940.php",
-      "value": "7,925",
+      "name": "Samsung Galaxy S26",
+      "url": "https://www.gsmarena.com/samsung_galaxy_s26-14456.php",
+      "value": "7,845",
       "label": "Daily Hits"
     },
     {
       "rank": 10,
-      "name": "Samsung Galaxy S26",
-      "url": "https://www.gsmarena.com/samsung_galaxy_s26-14456.php",
-      "value": "7,762",
+      "name": "Xiaomi 18 Pro",
+      "url": "https://www.gsmarena.com/xiaomi_18_pro-14959.php",
+      "value": "7,756",
       "label": "Daily Hits"
     }
   ],
@@ -98,7 +98,7 @@
       "rank": 4,
       "name": "Xiaomi 17 Ultra",
       "url": "https://www.gsmarena.com/xiaomi_17_ultra-14380.php",
-      "value": "557",
+      "value": "558",
       "label": "Favorites"
     },
     {
@@ -140,7 +140,7 @@
       "rank": 10,
       "name": "Honor Magic8 Pro",
       "url": "https://www.gsmarena.com/honor_magic8_pro-14231.php",
-      "value": "401",
+      "value": "402",
       "label": "Favorites"
     }
   ],
