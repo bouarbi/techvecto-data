@@ -1,74 +1,74 @@
 {
-  "updated_at": "2026-12-09 20:05 UTC",
+  "updated_at": "2026-12-10 22:03 UTC",
   "top10_daily": [
     {
       "rank": 1,
       "name": "Samsung Galaxy S27 Ultra",
       "url": "https://www.gsmarena.com/samsung_galaxy_s27_ultra-15075.php",
-      "value": "21,120",
+      "value": "21,197",
       "label": "Daily Hits"
     },
     {
       "rank": 2,
-      "name": "Motorola Signature 27",
-      "url": "https://www.gsmarena.com/motorola_signature_27-14955.php",
-      "value": "15,991",
+      "name": "Xiaomi 18",
+      "url": "https://www.gsmarena.com/xiaomi_18-15118.php",
+      "value": "19,189",
       "label": "Daily Hits"
     },
     {
       "rank": 3,
-      "name": "Xiaomi 18",
-      "url": "https://www.gsmarena.com/xiaomi_18-15118.php",
-      "value": "15,671",
+      "name": "Motorola Signature 27",
+      "url": "https://www.gsmarena.com/motorola_signature_27-14955.php",
+      "value": "17,226",
       "label": "Daily Hits"
     },
     {
       "rank": 4,
       "name": "Xiaomi 18 Pro Max",
       "url": "https://www.gsmarena.com/xiaomi_18_pro_max-14958.php",
-      "value": "14,301",
+      "value": "14,632",
       "label": "Daily Hits"
     },
     {
       "rank": 5,
       "name": "Apple iPhone 18 Pro Max",
       "url": "https://www.gsmarena.com/apple_iphone_18_pro_max-14716.php",
-      "value": "13,999",
+      "value": "13,937",
       "label": "Daily Hits"
     },
     {
       "rank": 6,
       "name": "Samsung Galaxy S26 Ultra",
       "url": "https://www.gsmarena.com/samsung_galaxy_s26_ultra-14320.php",
-      "value": "13,608",
+      "value": "13,722",
       "label": "Daily Hits"
     },
     {
       "rank": 7,
       "name": "Samsung Galaxy A57",
       "url": "https://www.gsmarena.com/samsung_galaxy_a57-14379.php",
-      "value": "13,383",
+      "value": "13,435",
       "label": "Daily Hits"
     },
     {
       "rank": 8,
       "name": "vivo iQOO 16s",
       "url": "https://www.gsmarena.com/vivo_iqoo_16s-15115.php",
-      "value": "12,956",
+      "value": "12,617",
       "label": "Daily Hits"
     },
     {
       "rank": 9,
       "name": "Samsung Galaxy A17",
       "url": "https://www.gsmarena.com/samsung_galaxy_a17-14041.php",
-      "value": "10,661",
+      "value": "10,683",
       "label": "Daily Hits"
     },
     {
       "rank": 10,
-      "name": "Xiaomi Redmi Note 17",
-      "url": "https://www.gsmarena.com/xiaomi_redmi_note_17-14846.php",
-      "value": "9,224",
+      "name": "Xiaomi 18 Pro",
+      "url": "https://www.gsmarena.com/xiaomi_18_pro-14959.php",
+      "value": "9,313",
       "label": "Daily Hits"
     }
   ],
@@ -77,7 +77,7 @@
       "rank": 1,
       "name": "Samsung Galaxy S26 Ultra",
       "url": "https://www.gsmarena.com/samsung_galaxy_s26_ultra-14320.php",
-      "value": "795",
+      "value": "794",
       "label": "Favorites"
     },
     {
@@ -126,7 +126,7 @@
       "rank": 8,
       "name": "Oppo Find X9 Ultra",
       "url": "https://www.gsmarena.com/oppo_find_x9_ultra-14548.php",
-      "value": "430",
+      "value": "433",
       "label": "Favorites"
     },
     {
@@ -166,12 +166,12 @@
       "url": "https://www.gsmarena.com/compare.php3?idPhone1=14456&idPhone2=14870"
     },
     {
-      "name": "Samsung Galaxy S25 vs. Galaxy S26",
-      "url": "https://www.gsmarena.com/compare.php3?idPhone1=13610&idPhone2=14456"
-    },
-    {
       "name": "Samsung Galaxy S26 Ultra vs. Galaxy S27 Ultra",
       "url": "https://www.gsmarena.com/compare.php3?idPhone1=14320&idPhone2=15075"
+    },
+    {
+      "name": "Samsung Galaxy S25 vs. Galaxy S26",
+      "url": "https://www.gsmarena.com/compare.php3?idPhone1=13610&idPhone2=14456"
     },
     {
       "name": "Samsung Galaxy A56 vs. Galaxy A57",
@@ -182,8 +182,8 @@
       "url": "https://www.gsmarena.com/compare.php3?idPhone1=14320&idPhone2=14716"
     },
     {
-      "name": "Google Pixel 11 vs. Google Pixel 11 Pro",
-      "url": "https://www.gsmarena.com/compare.php3?idPhone1=14799&idPhone2=14801"
+      "name": "Xiaomi 18 Pro Max vs. Xiaomi 18 Pro",
+      "url": "https://www.gsmarena.com/compare.php3?idPhone1=14958&idPhone2=14959"
     }
   ]
 }
