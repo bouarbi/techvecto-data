@@ -1,74 +1,74 @@
 {
-  "updated_at": "2026-12-17 12:31 UTC",
+  "updated_at": "2026-12-18 12:06 UTC",
   "top10_daily": [
     {
       "rank": 1,
-      "name": "Samsung Galaxy S27 Ultra",
-      "url": "https://www.gsmarena.com/samsung_galaxy_s27_ultra-15075.php",
-      "value": "18,438",
+      "name": "OnePlus Turbo 7 Pro",
+      "url": "https://www.gsmarena.com/oneplus_turbo_7_pro-15140.php",
+      "value": "18,571",
       "label": "Daily Hits"
     },
     {
       "rank": 2,
-      "name": "Xiaomi 18",
-      "url": "https://www.gsmarena.com/xiaomi_18-15118.php",
-      "value": "16,875",
+      "name": "Samsung Galaxy S27 Ultra",
+      "url": "https://www.gsmarena.com/samsung_galaxy_s27_ultra-15075.php",
+      "value": "18,332",
       "label": "Daily Hits"
     },
     {
       "rank": 3,
-      "name": "Motorola Signature 27",
-      "url": "https://www.gsmarena.com/motorola_signature_27-14955.php",
-      "value": "13,982",
+      "name": "OnePlus Turbo 7",
+      "url": "https://www.gsmarena.com/oneplus_turbo_7-15141.php",
+      "value": "16,765",
       "label": "Daily Hits"
     },
     {
       "rank": 4,
-      "name": "Xiaomi 18 Pro Max",
-      "url": "https://www.gsmarena.com/xiaomi_18_pro_max-14958.php",
-      "value": "13,434",
+      "name": "Xiaomi 18",
+      "url": "https://www.gsmarena.com/xiaomi_18-15118.php",
+      "value": "14,980",
       "label": "Daily Hits"
     },
     {
       "rank": 5,
-      "name": "vivo S70 Pro",
-      "url": "https://www.gsmarena.com/vivo_s70_pro-15126.php",
-      "value": "12,656",
+      "name": "Xiaomi 18 Pro Max",
+      "url": "https://www.gsmarena.com/xiaomi_18_pro_max-14958.php",
+      "value": "13,023",
       "label": "Daily Hits"
     },
     {
       "rank": 6,
-      "name": "Samsung Galaxy A57",
-      "url": "https://www.gsmarena.com/samsung_galaxy_a57-14379.php",
-      "value": "12,636",
+      "name": "Motorola Signature 27",
+      "url": "https://www.gsmarena.com/motorola_signature_27-14955.php",
+      "value": "13,007",
       "label": "Daily Hits"
     },
     {
       "rank": 7,
-      "name": "Apple iPhone 18 Pro Max",
-      "url": "https://www.gsmarena.com/apple_iphone_18_pro_max-14716.php",
-      "value": "12,369",
+      "name": "Samsung Galaxy A57",
+      "url": "https://www.gsmarena.com/samsung_galaxy_a57-14379.php",
+      "value": "12,594",
       "label": "Daily Hits"
     },
     {
       "rank": 8,
-      "name": "Samsung Galaxy S26 Ultra",
-      "url": "https://www.gsmarena.com/samsung_galaxy_s26_ultra-14320.php",
-      "value": "12,260",
+      "name": "Apple iPhone 18 Pro Max",
+      "url": "https://www.gsmarena.com/apple_iphone_18_pro_max-14716.php",
+      "value": "12,345",
       "label": "Daily Hits"
     },
     {
       "rank": 9,
-      "name": "Samsung Galaxy A17",
-      "url": "https://www.gsmarena.com/samsung_galaxy_a17-14041.php",
-      "value": "10,093",
+      "name": "Samsung Galaxy S26 Ultra",
+      "url": "https://www.gsmarena.com/samsung_galaxy_s26_ultra-14320.php",
+      "value": "12,117",
       "label": "Daily Hits"
     },
     {
       "rank": 10,
-      "name": "Xiaomi Redmi Note 17",
-      "url": "https://www.gsmarena.com/xiaomi_redmi_note_17-14846.php",
-      "value": "9,105",
+      "name": "vivo S70 Pro",
+      "url": "https://www.gsmarena.com/vivo_s70_pro-15126.php",
+      "value": "10,793",
       "label": "Daily Hits"
     }
   ],
@@ -84,7 +84,7 @@
       "rank": 2,
       "name": "OnePlus 15",
       "url": "https://www.gsmarena.com/oneplus_15-14206.php",
-      "value": "706",
+      "value": "707",
       "label": "Favorites"
     },
     {
@@ -98,7 +98,7 @@
       "rank": 4,
       "name": "Xiaomi 17 Ultra",
       "url": "https://www.gsmarena.com/xiaomi_17_ultra-14380.php",
-      "value": "568",
+      "value": "567",
       "label": "Favorites"
     },
     {
@@ -126,14 +126,14 @@
       "rank": 8,
       "name": "Oppo Find X9 Ultra",
       "url": "https://www.gsmarena.com/oppo_find_x9_ultra-14548.php",
-      "value": "435",
+      "value": "436",
       "label": "Favorites"
     },
     {
       "rank": 9,
       "name": "Xiaomi 17",
       "url": "https://www.gsmarena.com/xiaomi_17-14134.php",
-      "value": "417",
+      "value": "419",
       "label": "Favorites"
     },
     {
@@ -158,12 +158,12 @@
       "url": "https://www.gsmarena.com/compare.php3?idPhone1=14378&idPhone2=14379"
     },
     {
-      "name": "Samsung Galaxy S26 Ultra vs. Galaxy S27 Ultra",
-      "url": "https://www.gsmarena.com/compare.php3?idPhone1=14320&idPhone2=15075"
-    },
-    {
       "name": "Apple iPhone 17 Pro vs. iPhone 18 Pro",
       "url": "https://www.gsmarena.com/compare.php3?idPhone1=14049&idPhone2=14934"
+    },
+    {
+      "name": "Samsung Galaxy S26 Ultra vs. Galaxy S27 Ultra",
+      "url": "https://www.gsmarena.com/compare.php3?idPhone1=14320&idPhone2=15075"
     },
     {
       "name": "Xiaomi 18 Pro Max vs. Xiaomi 18 Pro",
