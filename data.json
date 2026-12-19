@@ -1,74 +1,74 @@
 {
-  "updated_at": "2026-12-18 12:06 UTC",
+  "updated_at": "2026-12-19 11:35 UTC",
   "top10_daily": [
     {
       "rank": 1,
-      "name": "OnePlus Turbo 7 Pro",
-      "url": "https://www.gsmarena.com/oneplus_turbo_7_pro-15140.php",
-      "value": "18,571",
+      "name": "Samsung Galaxy S27 Ultra",
+      "url": "https://www.gsmarena.com/samsung_galaxy_s27_ultra-15075.php",
+      "value": "18,411",
       "label": "Daily Hits"
     },
     {
       "rank": 2,
-      "name": "Samsung Galaxy S27 Ultra",
-      "url": "https://www.gsmarena.com/samsung_galaxy_s27_ultra-15075.php",
-      "value": "18,332",
+      "name": "OnePlus Turbo 7",
+      "url": "https://www.gsmarena.com/oneplus_turbo_7-15141.php",
+      "value": "16,703",
       "label": "Daily Hits"
     },
     {
       "rank": 3,
-      "name": "OnePlus Turbo 7",
-      "url": "https://www.gsmarena.com/oneplus_turbo_7-15141.php",
-      "value": "16,765",
+      "name": "ZTE nubia Z90",
+      "url": "https://www.gsmarena.com/zte_nubia_z90-15146.php",
+      "value": "13,634",
       "label": "Daily Hits"
     },
     {
       "rank": 4,
-      "name": "Xiaomi 18",
-      "url": "https://www.gsmarena.com/xiaomi_18-15118.php",
-      "value": "14,980",
+      "name": "OnePlus Turbo 7 Pro",
+      "url": "https://www.gsmarena.com/oneplus_turbo_7_pro-15140.php",
+      "value": "13,085",
       "label": "Daily Hits"
     },
     {
       "rank": 5,
-      "name": "Xiaomi 18 Pro Max",
-      "url": "https://www.gsmarena.com/xiaomi_18_pro_max-14958.php",
-      "value": "13,023",
+      "name": "Xiaomi 18",
+      "url": "https://www.gsmarena.com/xiaomi_18-15118.php",
+      "value": "12,917",
       "label": "Daily Hits"
     },
     {
       "rank": 6,
-      "name": "Motorola Signature 27",
-      "url": "https://www.gsmarena.com/motorola_signature_27-14955.php",
-      "value": "13,007",
+      "name": "Xiaomi 18 Pro Max",
+      "url": "https://www.gsmarena.com/xiaomi_18_pro_max-14958.php",
+      "value": "12,845",
       "label": "Daily Hits"
     },
     {
       "rank": 7,
       "name": "Samsung Galaxy A57",
       "url": "https://www.gsmarena.com/samsung_galaxy_a57-14379.php",
-      "value": "12,594",
+      "value": "12,696",
       "label": "Daily Hits"
     },
     {
       "rank": 8,
       "name": "Apple iPhone 18 Pro Max",
       "url": "https://www.gsmarena.com/apple_iphone_18_pro_max-14716.php",
-      "value": "12,345",
+      "value": "12,427",
       "label": "Daily Hits"
     },
     {
       "rank": 9,
-      "name": "Samsung Galaxy S26 Ultra",
-      "url": "https://www.gsmarena.com/samsung_galaxy_s26_ultra-14320.php",
-      "value": "12,117",
+      "name": "Motorola Signature 27",
+      "url": "https://www.gsmarena.com/motorola_signature_27-14955.php",
+      "value": "12,236",
       "label": "Daily Hits"
     },
     {
       "rank": 10,
-      "name": "vivo S70 Pro",
-      "url": "https://www.gsmarena.com/vivo_s70_pro-15126.php",
-      "value": "10,793",
+      "name": "Samsung Galaxy S26 Ultra",
+      "url": "https://www.gsmarena.com/samsung_galaxy_s26_ultra-14320.php",
+      "value": "12,108",
       "label": "Daily Hits"
     }
   ],
@@ -77,7 +77,7 @@
       "rank": 1,
       "name": "Samsung Galaxy S26 Ultra",
       "url": "https://www.gsmarena.com/samsung_galaxy_s26_ultra-14320.php",
-      "value": "797",
+      "value": "799",
       "label": "Favorites"
     },
     {
@@ -112,35 +112,35 @@
       "rank": 6,
       "name": "Apple iPhone 17 Pro Max",
       "url": "https://www.gsmarena.com/apple_iphone_17_pro_max-13964.php",
-      "value": "506",
+      "value": "507",
       "label": "Favorites"
     },
     {
       "rank": 7,
-      "name": "Xiaomi Poco F7",
-      "url": "https://www.gsmarena.com/xiaomi_poco_f7-13951.php",
-      "value": "475",
+      "name": "Oppo Find X9 Ultra",
+      "url": "https://www.gsmarena.com/oppo_find_x9_ultra-14548.php",
+      "value": "435",
       "label": "Favorites"
     },
     {
       "rank": 8,
-      "name": "Oppo Find X9 Ultra",
-      "url": "https://www.gsmarena.com/oppo_find_x9_ultra-14548.php",
-      "value": "436",
+      "name": "Xiaomi 17",
+      "url": "https://www.gsmarena.com/xiaomi_17-14134.php",
+      "value": "420",
       "label": "Favorites"
     },
     {
       "rank": 9,
-      "name": "Xiaomi 17",
-      "url": "https://www.gsmarena.com/xiaomi_17-14134.php",
-      "value": "419",
+      "name": "Honor Magic8 Pro",
+      "url": "https://www.gsmarena.com/honor_magic8_pro-14231.php",
+      "value": "406",
       "label": "Favorites"
     },
     {
       "rank": 10,
-      "name": "Honor Magic8 Pro",
-      "url": "https://www.gsmarena.com/honor_magic8_pro-14231.php",
-      "value": "406",
+      "name": "Xiaomi Poco F8 Ultra",
+      "url": "https://www.gsmarena.com/xiaomi_poco_f8_ultra-14301.php",
+      "value": "387",
       "label": "Favorites"
     }
   ],
