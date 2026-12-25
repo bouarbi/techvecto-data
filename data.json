@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-24 13:23 UTC",
+  "updated_at": "2026-12-25 13:11 UTC",
   "top10_daily": [
     {
       "rank": 1,
-      "name": "Xiaomi Redmi Note 18 Pro Max (China)",
-      "url": "https://www.gsmarena.com/xiaomi_redmi_note_18_pro_max_(china)-15163.php",
-      "value": "22,893",
+      "name": "Samsung Galaxy S27 Ultra",
+      "url": "https://www.gsmarena.com/samsung_galaxy_s27_ultra-15075.php",
+      "value": "20,181",
       "label": "Daily Hits"
     },
     {
       "rank": 2,
-      "name": "Samsung Galaxy S27 Ultra",
-      "url": "https://www.gsmarena.com/samsung_galaxy_s27_ultra-15075.php",
-      "value": "19,911",
+      "name": "Xiaomi Redmi Note 18 Pro Max (China)",
+      "url": "https://www.gsmarena.com/xiaomi_redmi_note_18_pro_max_(china)-15163.php",
+      "value": "19,956",
       "label": "Daily Hits"
     },
     {
@@ -24,51 +24,51 @@
     },
     {
       "rank": 4,
-      "name": "Xiaomi 18 Pro Max",
-      "url": "https://www.gsmarena.com/xiaomi_18_pro_max-14958.php",
-      "value": "13,127",
+      "name": "Oppo A7 Ultra",
+      "url": "https://www.gsmarena.com/oppo_a7_ultra-15162.php",
+      "value": "13,069",
       "label": "Daily Hits"
     },
     {
       "rank": 5,
       "name": "Apple iPhone 18 Pro Max",
       "url": "https://www.gsmarena.com/apple_iphone_18_pro_max-14716.php",
-      "value": "12,891",
+      "value": "12,785",
       "label": "Daily Hits"
     },
     {
       "rank": 6,
-      "name": "Samsung Galaxy S26 Ultra",
-      "url": "https://www.gsmarena.com/samsung_galaxy_s26_ultra-14320.php",
-      "value": "12,486",
+      "name": "Xiaomi 18 Pro Max",
+      "url": "https://www.gsmarena.com/xiaomi_18_pro_max-14958.php",
+      "value": "12,695",
       "label": "Daily Hits"
     },
     {
       "rank": 7,
-      "name": "Oppo A7 Ultra",
-      "url": "https://www.gsmarena.com/oppo_a7_ultra-15162.php",
-      "value": "12,083",
+      "name": "Samsung Galaxy S26 Ultra",
+      "url": "https://www.gsmarena.com/samsung_galaxy_s26_ultra-14320.php",
+      "value": "12,422",
       "label": "Daily Hits"
     },
     {
       "rank": 8,
-      "name": "OnePlus Turbo 7",
-      "url": "https://www.gsmarena.com/oneplus_turbo_7-15141.php",
-      "value": "11,134",
+      "name": "Samsung Galaxy A17",
+      "url": "https://www.gsmarena.com/samsung_galaxy_a17-14041.php",
+      "value": "10,528",
       "label": "Daily Hits"
     },
     {
       "rank": 9,
-      "name": "Samsung Galaxy A17",
-      "url": "https://www.gsmarena.com/samsung_galaxy_a17-14041.php",
-      "value": "10,610",
+      "name": "OnePlus Turbo 7",
+      "url": "https://www.gsmarena.com/oneplus_turbo_7-15141.php",
+      "value": "10,011",
       "label": "Daily Hits"
     },
     {
       "rank": 10,
       "name": "Motorola Signature 27",
       "url": "https://www.gsmarena.com/motorola_signature_27-14955.php",
-      "value": "9,946",
+      "value": "9,465",
       "label": "Daily Hits"
     }
   ],
@@ -84,14 +84,14 @@
       "rank": 2,
       "name": "OnePlus 15",
       "url": "https://www.gsmarena.com/oneplus_15-14206.php",
-      "value": "707",
+      "value": "709",
       "label": "Favorites"
     },
     {
       "rank": 3,
       "name": "Xiaomi 17 Pro Max",
       "url": "https://www.gsmarena.com/xiaomi_17_pro_max-14181.php",
-      "value": "658",
+      "value": "657",
       "label": "Favorites"
     },
     {
@@ -105,7 +105,7 @@
       "rank": 5,
       "name": "Oppo Find X9 Pro",
       "url": "https://www.gsmarena.com/oppo_find_x9_pro-14094.php",
-      "value": "514",
+      "value": "515",
       "label": "Favorites"
     },
     {
@@ -119,7 +119,7 @@
       "rank": 7,
       "name": "Xiaomi 17",
       "url": "https://www.gsmarena.com/xiaomi_17-14134.php",
-      "value": "420",
+      "value": "421",
       "label": "Favorites"
     },
     {
@@ -140,7 +140,7 @@
       "rank": 10,
       "name": "Xiaomi Poco X8 Pro Max",
       "url": "https://www.gsmarena.com/xiaomi_poco_x8_pro_max-14507.php",
-      "value": "380",
+      "value": "381",
       "label": "Favorites"
     }
   ],
