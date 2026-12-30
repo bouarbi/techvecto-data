@@ -1,74 +1,74 @@
 {
-  "updated_at": "2026-12-29 14:39 UTC",
+  "updated_at": "2026-12-30 13:46 UTC",
   "top10_daily": [
     {
       "rank": 1,
-      "name": "Nothing Phone (4c)",
-      "url": "https://www.gsmarena.com/nothing_phone_(4c)-15181.php",
-      "value": "24,261",
+      "name": "Samsung Galaxy S27 Ultra",
+      "url": "https://www.gsmarena.com/samsung_galaxy_s27_ultra-15075.php",
+      "value": "21,907",
       "label": "Daily Hits"
     },
     {
       "rank": 2,
-      "name": "Samsung Galaxy S27 Ultra",
-      "url": "https://www.gsmarena.com/samsung_galaxy_s27_ultra-15075.php",
-      "value": "21,827",
+      "name": "Realme 17 Ultra",
+      "url": "https://www.gsmarena.com/realme_17_ultra-15184.php",
+      "value": "15,124",
       "label": "Daily Hits"
     },
     {
       "rank": 3,
-      "name": "Realme 17 Ultra",
-      "url": "https://www.gsmarena.com/realme_17_ultra-15184.php",
-      "value": "17,271",
+      "name": "Nothing Phone (4c)",
+      "url": "https://www.gsmarena.com/nothing_phone_(4c)-15181.php",
+      "value": "14,962",
       "label": "Daily Hits"
     },
     {
       "rank": 4,
-      "name": "Xiaomi Redmi Note 18 Pro Max (China)",
-      "url": "https://www.gsmarena.com/xiaomi_redmi_note_18_pro_max_(china)-15163.php",
-      "value": "14,048",
+      "name": "Honor X90 Pro Max",
+      "url": "https://www.gsmarena.com/honor_x90_pro_max-15190.php",
+      "value": "13,704",
       "label": "Daily Hits"
     },
     {
       "rank": 5,
       "name": "Samsung Galaxy A57",
       "url": "https://www.gsmarena.com/samsung_galaxy_a57-14379.php",
-      "value": "13,796",
+      "value": "13,669",
       "label": "Daily Hits"
     },
     {
       "rank": 6,
-      "name": "Apple iPhone 18 Pro Max",
-      "url": "https://www.gsmarena.com/apple_iphone_18_pro_max-14716.php",
-      "value": "13,032",
+      "name": "Xiaomi Redmi Note 18 Pro Max (China)",
+      "url": "https://www.gsmarena.com/xiaomi_redmi_note_18_pro_max_(china)-15163.php",
+      "value": "13,078",
       "label": "Daily Hits"
     },
     {
       "rank": 7,
-      "name": "Samsung Galaxy S26 Ultra",
-      "url": "https://www.gsmarena.com/samsung_galaxy_s26_ultra-14320.php",
-      "value": "12,735",
+      "name": "Apple iPhone 18 Pro Max",
+      "url": "https://www.gsmarena.com/apple_iphone_18_pro_max-14716.php",
+      "value": "12,878",
       "label": "Daily Hits"
     },
     {
       "rank": 8,
-      "name": "vivo Y700 Pro Max",
-      "url": "https://www.gsmarena.com/vivo_y700_pro_max-15182.php",
-      "value": "12,115",
+      "name": "Samsung Galaxy S26 Ultra",
+      "url": "https://www.gsmarena.com/samsung_galaxy_s26_ultra-14320.php",
+      "value": "12,638",
       "label": "Daily Hits"
     },
     {
       "rank": 9,
       "name": "Xiaomi 18 Pro Max",
       "url": "https://www.gsmarena.com/xiaomi_18_pro_max-14958.php",
-      "value": "11,681",
+      "value": "11,233",
       "label": "Daily Hits"
     },
     {
       "rank": 10,
-      "name": "Oppo A7 Ultra",
-      "url": "https://www.gsmarena.com/oppo_a7_ultra-15162.php",
-      "value": "10,755",
+      "name": "Samsung Galaxy A17",
+      "url": "https://www.gsmarena.com/samsung_galaxy_a17-14041.php",
+      "value": "10,538",
       "label": "Daily Hits"
     }
   ],
@@ -98,7 +98,7 @@
       "rank": 4,
       "name": "Xiaomi 17 Ultra",
       "url": "https://www.gsmarena.com/xiaomi_17_ultra-14380.php",
-      "value": "568",
+      "value": "569",
       "label": "Favorites"
     },
     {
@@ -112,14 +112,14 @@
       "rank": 6,
       "name": "Oppo Find X9 Ultra",
       "url": "https://www.gsmarena.com/oppo_find_x9_ultra-14548.php",
-      "value": "439",
+      "value": "441",
       "label": "Favorites"
     },
     {
       "rank": 7,
       "name": "Xiaomi 17",
       "url": "https://www.gsmarena.com/xiaomi_17-14134.php",
-      "value": "421",
+      "value": "420",
       "label": "Favorites"
     },
     {
@@ -140,7 +140,7 @@
       "rank": 10,
       "name": "Motorola Signature 27",
       "url": "https://www.gsmarena.com/motorola_signature_27-14955.php",
-      "value": "384",
+      "value": "386",
       "label": "Favorites"
     }
   ],
